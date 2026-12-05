@@ -1,0 +1,45 @@
+{
+  "features": [
+    "autohint_shaping",
+    "bytemuck",
+    "std"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_font-types_license": "external_rust_crates_font-types-0.12_license",
+    "external_rust_crates_read-fonts_license": "external_rust_crates_read-fonts-0.47_license",
+    "external_rust_crates_skrifa_license": "external_rust_crates_skrifa-0.50_license",
+    "libfont_types": "libfont_types_0_12",
+    "libread_fonts": "libread_fonts_0_47",
+    "libskrifa": "libskrifa_0_50",
+    "libyoke": "libyoke_icu23"
+  },
+  "package": {
+    "font-types": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    },
+    "read-fonts": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    },
+    "skrifa": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "workspace_excludes": [
+    "fauntlet",
+    "font-codegen",
+    "font-test-data",
+    "fuzz",
+    "incremental-font-transfer",
+    "shared-brotli-patch-decoder",
+    "skera",
+    "write-fonts"
+  ]
+}
